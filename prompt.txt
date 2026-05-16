@@ -1,0 +1,36 @@
+Esto se ha hecho con Inteligencia Artificial, los demás detalles como imágenes y pulido de datos es implementación 
+hecha por mi misma
+-----------------------------------------------------
+Prompt 1:
+
+Necesito una pagina web con lenguaje html5, css y JavaScript tematizada de Super Smash Bros Ultimate que contenga 4 inputs para poder escribir datos como nombre del personaje, escenarios, items y modos de juego como si fuera una enciclopedia.
+Toma a considerar esto:
+
+1. Enlistando los 89 personajes disponibles con sus datos como movimientos y caracteristicas
+
+2. Los escenarios que tengan descripcion de donde provienen
+
+3. La descripcion de los diferentes items del juego
+
+4. La descripcion de cuales modos de juego hay y como se juegan 
+
+--------------------------------------------------------------------
+Prompt 2:
+
+Tiene que ser de la mayor calidad posible como si fuera creado por la misma nintendo y solicitado por el creador de la saga 
+Masahiro Sakurai para llamar la atencion de los fans seguidores del videojuego, hecho por un programador senior tomando en 
+cuenta todo al pie de la letra de las instrucciones indicadas por Nintendo, que sea responsivo, con animaciones y con colores 
+que sean adecuados para una presentacion mas que bonito
+
+Agregar una funcion que cumpla 2 diferentes propositos
+
+1. Agregacion, modificacion y eliminacion de comentarios para los usuarios que quieran dar su opinion al respecto
+
+2. Agregacion y Modificacion de datos que estan en la enciclopedia para algun dato en especifico que las 
+opciones para agregar sean escenarios, items y modos de juego
+
+--------------------------------------------------------------------------
+Prompt 3:
+
+Necesito la implementación una animacion que para cuando se de click a un personaje del roster, se pueda 
+expandir el cuadro de manera vertical para que se tenga mejor vista de la imagen del personaje seleccionado

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPER SMASH BROS CENTER</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <header class="hero">
+            <div class="brand">
+                <div class="brand-art">
+                    <!-- Abstract SVG illustration inspired by arena/shockwaves -->
+                    <svg id="brandSvg" width="96" height="48" viewBox="0 0 192 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="g1" x1="0" x2="1">
+                                <stop offset="0" stop-color="#FFCC33" />
+                                <stop offset="1" stop-color="#3AA0FF" />
+                            </linearGradient>
+                        </defs>
+                        <g fill="none" stroke="url(#g1)" stroke-width="6" stroke-linecap="round">
+                            <path class="arc arc-1" d="M10 48 C40 10, 152 10, 182 48"/>
+                            <path class="arc arc-2" d="M22 48 C52 22, 140 22, 170 48"/>
+                            <circle class="core" cx="96" cy="48" r="8" fill="#FFCC33" />
+                        </g>
+                    </svg>
+                </div>
+                <div>
+                    <h1>Super Smash Bros. Ultimate — Enciclopedia</h1>
+                    <p class="tag">Nombres oficiales, fichas originales y búsqueda avanzada</p>
+                </div>
+                <button id="themeToggle" class="theme-toggle" aria-label="Cambiar tema">🌙</button>
+            </div>
+            <div class="search-row">
+                <div class="input-group">
+                    <label for="inputPersonaje">Personaje</label>
+                    <input id="inputPersonaje" list="listaPersonajes" placeholder="Buscar personaje...">
+                    <datalist id="listaPersonajes"></datalist>
+                </div>
+                <div class="input-group">
+                    <label for="inputEscenario">Escenario</label>
+                    <input id="inputEscenario" list="listaEscenarios" placeholder="Buscar escenario...">
+                    <datalist id="listaEscenarios"></datalist>
+                </div>
+                <div class="input-group">
+                    <label for="inputItem">Ítem</label>
+                    <input id="inputItem" list="listaItems" placeholder="Buscar ítem...">
+                    <datalist id="listaItems"></datalist>
+                </div>
+                <div class="input-group">
+                    <label for="inputModo">Modo</label>
+                    <input id="inputModo" list="listaModos" placeholder="Buscar modo...">
+                    <datalist id="listaModos"></datalist>
+                </div>
+                <div class="actions">
+                    <button id="btnBuscar" class="btn-primary">Buscar</button>
+                    <button id="btnVerTodos" class="btn-ghost">Ver todo</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="content">
+            <section class="panel info-panel" id="resultados">
+                <h2>Resultados</h2>
+                <p class="muted">Selecciona un campo y haz clic en "Buscar" o explora el contenido completo.</p>
+                <div id="grid" class="grid"></div>
+            </section>
+
+            <aside class="panel sidebar">
+                <h3>Explorar</h3>
+                <button id="btnRoster" class="btn-link">Ver roster completo</button>
+                <button id="btnEscenarios" class="btn-link">Ver escenarios</button>
+                <button id="btnItems" class="btn-link">Ver ítems</button>
+                <button id="btnModos" class="btn-link">Ver modos de juego</button>
+
+                <div class="admin-section">
+                    <h3>Administrar comentarios</h3>
+                    <div class="form-group">
+                        <label for="commentAction">Acción</label>
+                        <select id="commentAction">
+                            <option value="add">Agregar</option>
+                            <option value="edit">Editar</option>
+                            <option value="delete">Eliminar</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="commentCharacter">Personaje</label>
+                        <input id="commentCharacter" placeholder="Nombre del personaje">
+                    </div>
+                    <div class="form-group comment-user-group">
+                        <label for="commentUser">Usuario</label>
+                        <input id="commentUser" placeholder="Tu nombre (opcional)">
+                    </div>
+                    <div class="form-group comment-id-group hidden">
+                        <label for="commentId">ID comentario</label>
+                        <input id="commentId" placeholder="ID del comentario para editar/eliminar">
+                    </div>
+                    <div class="form-group comment-text-group">
+                        <label for="commentText">Comentario</label>
+                        <textarea id="commentText" rows="2" placeholder="Texto del comentario"></textarea>
+                    </div>
+                    <button id="btnCommentSubmit" class="btn-primary">Aplicar comentario</button>
+
+                    <h3>Administrar enciclopedia</h3>
+                    <div class="form-group">
+                        <label for="dataType">Tipo</label>
+                        <select id="dataType">
+                            <option value="stage">Escenario</option>
+                            <option value="item">Ítem</option>
+                            <option value="mode">Modo</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="dataAction">Acción</label>
+                        <select id="dataAction">
+                            <option value="add">Agregar</option>
+                            <option value="edit">Editar</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="dataName">Nombre</label>
+                        <input id="dataName" placeholder="Nombre del dato">
+                    </div>
+                    <div class="form-group data-origin-group hidden">
+                        <label for="dataOrigin">Origen</label>
+                        <textarea id="dataOrigin" rows="2" placeholder="Descripción del escenario"></textarea>
+                    </div>
+                    <div class="form-group data-desc-group">
+                        <label for="dataDesc">Descripción</label>
+                        <textarea id="dataDesc" rows="2" placeholder="Descripción del ítem o modo"></textarea>
+                    </div>
+                    <div class="form-group data-newname-group hidden">
+                        <label for="dataNewName">Nuevo nombre</label>
+                        <input id="dataNewName" placeholder="Modificar nombre (opcional)">
+                    </div>
+                    <button id="btnDataSubmit" class="btn-primary">Aplicar enciclopedia</button>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <small>Contenido: nombres oficiales. Descripciones y fichas generadas originalmente para esta enciclopedia.</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
